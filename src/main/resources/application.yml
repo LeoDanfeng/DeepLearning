@@ -1,0 +1,34 @@
+server:
+  servlet:
+    encoding:
+      enabled: false
+  port: 8080
+boot:
+  auto: true
+
+spring:
+  application:
+    name: "AI-programs"
+  r2dbc:
+    url: r2dbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/design?serverZoneId=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF8&autoReconnect=true
+    username: admin
+    password: admin
+    # 可选：连接池配置（如 HikariCP）
+    pool:
+      max-size: 10
+      max-idle-time: 30m
+  redis:
+    host: "example.redis.host"
+    port: 6379
+    password: "redispass"
+  data:
+    mongodb:
+      host: ${MONGO_HOST:localhost}
+      port: ${MONGO_PORT:27017}
+      database: demo
+      username: admin
+      password: password
+      authentication-database: admin
+
+#  tomcat:
+#    uri-encoding: BIG5

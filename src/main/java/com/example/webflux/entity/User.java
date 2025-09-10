@@ -1,0 +1,14 @@
+package com.example.webflux.entity;
+
+import lombok.Data;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.relational.core.mapping.Table;
+
+@Data
+@Table("account")
+public class User {
+    @Id
+    private Long id;
+    private String username;
+    private String password;
+}

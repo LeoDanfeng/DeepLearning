@@ -1,0 +1,97 @@
+x is left child of his parent
+
+case 1  s is red, p is black
+       p(B)
+    x(B)     s(R)
+           sl(B)  sr(B)
+
+         s(B)
+      p(B)   sr(B)
+    x(B) sl(B)
+
+case 2 s is black, both sl and sr all black
+        p(R)
+     x(B)    s(B)
+          sl(B) sr(B)
+
+          p(B)
+      x(B)    s(R)
+            sl(B) sr(B)
+          ===
+        p(B)
+     x(B)    s(B)
+          sl(B) sr(B)
+
+        p(B) -> new x
+     x(B)    s(R)
+          sl(B) sr(B)
+
+case 3 s is black, sl is red, sr is black
+        p(BR)
+     x(B)    s(B)
+          sl(R) sr(B)
+
+        p(BR)
+     x(B)    sl(B)
+                s(R)
+                   sr(B)
+
+
+case 4 s is black, sl is black, sr is red
+        p(BR)
+     x(B)    s(B)
+          sl(B) sr(R)
+
+        s(BR)
+      p(B)   sr(B)
+   x(B)  sl(B)
+==============================
+x is right child of his parent
+
+case 1  s is red, p is black
+        p(B)
+     s(R)      x(B)
+  sl(B) sr(B)
+
+         s(B)
+       sl(B)   p(R)
+             sr(B)  x(B)
+
+case 2 s is black, both sl and sr all black
+         p(R)
+     s(B)     x(B)
+  sl(B)sr(B)
+
+          p(B)
+     s(R)      x(B)
+   sl(B)sr(B)
+         ===
+         p(B)
+     s(B)      x(B)
+   sl(B)sr(B)
+          p(B) -> new x
+     s(R)      x(B)
+   sl(B)sr(B)
+
+case 3 s is black, sl is red, sr is black
+          p(BR)
+      s(B)     x(B)
+    sl(R)sr(B)
+
+          s(BR)
+       sl(B)    p(B)
+             sr(B)   x(B)
+
+case 4 s is black, sl is black, sr is red
+           p(BR)
+       s(B)     x(B)
+    sl(B)sr(R)
+
+           p(BR)
+        sl(B)   x(B)
+      s(R)
+    sl(B)
+
+
+
+
